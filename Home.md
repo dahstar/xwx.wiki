@@ -1,1 +1,3 @@
 Welcome to the xwx wiki!
+Xwx is an open-source big data and ai     for communicating peoples and connect them on the base of  their work .
+for example if you type xwx.python.currentdir  on the integrated tool it calculates the current directory of file on base of https://github.com/dahstar/xwx/blob/main/python.currentdir code and stores it on current dir value and then you can print it or do what you like
