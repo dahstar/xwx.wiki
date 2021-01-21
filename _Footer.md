@@ -1,0 +1,1 @@
+# copying and all right reserved by dawood abbaspour hasanlue 2021
